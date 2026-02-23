@@ -1,0 +1,957 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kundan Kumar | Full Stack Developer Portfolio</title>
+
+    <!-- Bootstrap 5 -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- FontAwesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+
+    <!-- AOS Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+
+    <!-- Google Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Fira+Code:wght@400;500;600&family=IBM+Plex+Sans:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top glass-nav">
+      <div class="container">
+        <a class="navbar-brand terminal-text" href="#hero">
+          <span class="prompt">$</span> Kundan<span class="cursor-blink"
+            >_</span
+          >
+        </a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="#about">./about</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#projects">./projects</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#skills">./skills</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#experience">./experience</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#contact">./contact</a>
+            </li>
+            <li class="nav-item">
+              <a
+                class="nav-link"
+                href="https://github.com/kundansingh333"
+                target="_blank"
+              >
+                <i class="fab fa-github"></i>
+              </a>
+            </li>
+            <li class="nav-item">
+              <a
+                class="nav-link"
+                href="https://www.linkedin.com/in/kundankumar333/"
+                target="_blank"
+              >
+                <i class="fab fa-linkedin"></i>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+      <div class="cyber-grid"></div>
+      <div class="container">
+        <div class="row align-items-center min-vh-100">
+          <div class="col-lg-10 mx-auto text-center">
+            <div class="hero-content" data-aos="fade-up">
+              <div class="terminal-header mb-4">
+                <span class="dot dot-red"></span>
+                <span class="dot dot-yellow"></span>
+                <span class="dot dot-green"></span>
+              </div>
+
+              <h1 class="hero-greeting mb-3">
+                <span class="prompt">~$</span> Hi, I'm
+                <span style="color: #915eff">Kundan</span>
+              </h1>
+
+              <h2 class="hero-title mb-4">
+                <span id="typed-text"></span>
+                <span class="typing-cursor">|</span>
+              </h2>
+
+              <p class="hero-subtitle mb-5">
+                I develop responsive and user-friendly websites<br />
+                with a focus on modern technologies and clear code
+              </p>
+
+              <!-- Search Engine Mock -->
+              <div
+                class="search-mock glass-card"
+                data-aos="zoom-in"
+                data-aos-delay="200"
+              >
+                <div class="search-icon">
+                  <i class="fas fa-search"></i>
+                </div>
+                <input
+                  type="text"
+                  class="search-input"
+                  placeholder="Search through my projects, skills, and experience..."
+                  readonly
+                />
+                <div class="search-shortcut">
+                  <kbd>Ctrl</kbd> + <kbd>K</kbd>
+                </div>
+              </div>
+
+              <div
+                class="hero-cta mt-5"
+                data-aos="fade-up"
+                data-aos-delay="400"
+              >
+                <a href="#projects" class="btn btn-primary btn-glow me-3">
+                  <i class="fas fa-code me-2"></i>View Projects
+                </a>
+                <a href="#contact" class="btn btn-outline-primary me-3">
+                  <i class="fas fa-envelope me-2"></i>Get In Touch
+                </a>
+                <a
+                  href="./college_cv.pdf"
+                  class="btn btn-outline-primary"
+                  download
+                >
+                  <i class="fas fa-download me-2"></i>Download CV
+                </a>
+              </div>
+
+              <div
+                class="scroll-indicator mt-5"
+                data-aos="fade-up"
+                data-aos-delay="600"
+              >
+                <i class="fas fa-chevron-down"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section py-5">
+      <div class="container">
+        <div class="section-header mb-5" data-aos="fade-up">
+          <h2 class="section-title">
+            <span class="prompt">$</span> cat ./about.txt
+          </h2>
+          <p class="section-subtitle">Introduction & Overview</p>
+        </div>
+
+        <div
+          class="glass-card p-4 p-md-5"
+          data-aos="fade-up"
+          data-aos-delay="100"
+        >
+          <p
+            class="lead mb-4"
+            style="
+              color: var(--text-primary);
+              font-size: 1.1rem;
+              line-height: 1.8;
+            "
+          >
+            I'm a skilled
+            <strong class="text-gradient">Full Stack Developer</strong> with
+            experience in JavaScript and expertise in frameworks like
+            <strong>React, Node.js, and Express.js</strong>. I have a passion
+            for coding and love to learn new things. I'm a quick learner and a
+            team player. I have a strong foundation in frontend and backend
+            development, and I'm always looking to improve my skills.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section - Bento Grid -->
+    <section id="projects" class="projects-section py-5">
+      <div class="container">
+        <div class="section-header mb-5" data-aos="fade-up">
+          <h2 class="section-title">
+            <span class="prompt">$</span> ls ./projects
+          </h2>
+          <p class="section-subtitle">My work</p>
+        </div>
+
+        <div class="glass-card p-4 mb-4" data-aos="fade-up">
+          <p
+            style="
+              color: var(--text-secondary);
+              font-size: 1rem;
+              line-height: 1.8;
+            "
+          >
+            Following projects showcase my skills and experience through
+            real-world examples of my work. Each project is briefly described
+            with links to code repositories and live demos in it. It reflects my
+            ability to solve complex problems, work with different technologies,
+            and manage projects effectively.
+          </p>
+        </div>
+
+        <div class="bento-grid">
+          <!-- Project 1: Taste Trial -->
+          <div
+            class="project-card glass-card"
+            data-aos="fade-up"
+            data-aos-delay="100"
+          >
+            <div class="project-image">
+              <div class="project-placeholder">
+                <i class="fas fa-utensils fa-3x"></i>
+              </div>
+              <div class="project-overlay">
+                <div class="project-links">
+                  <a
+                    href="#"
+                    class="project-link"
+                    target="_blank"
+                    title="View Live Demo"
+                  >
+                    <i class="fas fa-external-link-alt"></i>
+                  </a>
+                  <a
+                    href="https://github.com/kundansingh333/TasteTrial"
+                    class="project-link"
+                    target="_blank"
+                    title="View Code"
+                  >
+                    <i class="fab fa-github"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+            <div class="project-content">
+              <h3 class="project-title">Taste Trial</h3>
+              <p class="project-description">
+                A restaurant discovery website that helps users find dining
+                options with menus, reviews, and ratings. It connects users to
+                the best nearby restaurants for an enhanced dining experience.
+              </p>
+              <div class="tech-stack">
+                <span class="tech-badge">EJS</span>
+                <span class="tech-badge">MongoDB</span>
+                <span class="tech-badge">Bootstrap</span>
+                <span class="tech-badge">Node.js</span>
+                <span class="tech-badge">Express</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 2: Weather App -->
+          <div
+            class="project-card glass-card"
+            data-aos="fade-up"
+            data-aos-delay="200"
+          >
+            <div class="project-image">
+              <div class="project-placeholder">
+                <i class="fas fa-cloud-sun fa-3x"></i>
+              </div>
+              <div class="project-overlay">
+                <div class="project-links">
+                  <a href="#" class="project-link" target="_blank">
+                    <i class="fas fa-external-link-alt"></i>
+                  </a>
+                  <a
+                    href="https://github.com/kundansingh333/weather-app"
+                    class="project-link"
+                    target="_blank"
+                  >
+                    <i class="fab fa-github"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+            <div class="project-content">
+              <h3 class="project-title">Weather App</h3>
+              <p class="project-description">
+                A weather checker app that provides real-time updates on current
+                weather conditions. It helps users stay informed about
+                temperature, humidity, and more with ease.
+              </p>
+              <div class="tech-stack">
+                <span class="tech-badge">React</span>
+                <span class="tech-badge">REST API</span>
+                <span class="tech-badge">Tailwind CSS</span>
+                <span class="tech-badge">JavaScript</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 3: Spotify Clone -->
+          <div
+            class="project-card glass-card"
+            data-aos="fade-up"
+            data-aos-delay="300"
+          >
+            <div class="project-image">
+              <div class="project-placeholder">
+                <i class="fab fa-spotify fa-3x"></i>
+              </div>
+              <div class="project-overlay">
+                <div class="project-links">
+                  <a href="#" class="project-link" target="_blank">
+                    <i class="fas fa-external-link-alt"></i>
+                  </a>
+                  <a
+                    href="https://github.com/kundansingh333/spotify-clones"
+                    class="project-link"
+                    target="_blank"
+                  >
+                    <i class="fab fa-github"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+            <div class="project-content">
+              <h3 class="project-title">Spotify Clone</h3>
+              <p class="project-description">
+                A non-functional Spotify clone designed to mimic the platform's
+                user interface. It showcases the layout and design elements
+                without actual music streaming capabilities.
+              </p>
+              <div class="tech-stack">
+                <span class="tech-badge">JavaScript</span>
+                <span class="tech-badge">HTML5</span>
+                <span class="tech-badge">CSS3</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Terminal Section -->
+    <section id="skills" class="skills-section py-5">
+      <div class="container">
+        <div class="section-header mb-5" data-aos="fade-up">
+          <h2 class="section-title">
+            <span class="prompt">$</span> cat ./skills.txt
+          </h2>
+          <p class="section-subtitle">Technical expertise & proficiencies</p>
+        </div>
+
+        <div
+          class="terminal-container glass-card"
+          data-aos="fade-up"
+          data-aos-delay="100"
+        >
+          <div class="terminal-header">
+            <span class="dot dot-red"></span>
+            <span class="dot dot-yellow"></span>
+            <span class="dot dot-green"></span>
+            <span class="terminal-title">skills.sh</span>
+          </div>
+          <div class="terminal-body">
+            <div class="terminal-line">
+              <span class="prompt-symbol">~$</span>
+              <span class="command">./display_skills.sh</span>
+            </div>
+            <div class="terminal-line output">
+              <span class="comment"># Loading technical skills...</span>
+            </div>
+            <div class="terminal-line output">
+              <span class="bracket">[</span><span class="success">✓</span
+              ><span class="bracket">]</span> Skills loaded successfully
+            </div>
+            <div class="terminal-line blank"></div>
+
+            <div class="skills-grid">
+              <div
+                class="skill-category"
+                data-aos="fade-right"
+                data-aos-delay="200"
+              >
+                <div class="category-header">
+                  <i class="fas fa-code"></i>
+                  <span class="category-title">Frontend Development</span>
+                </div>
+                <div class="skill-list">
+                  <div class="skill-item">
+                    <span class="skill-name">HTML5</span>
+                    <div class="skill-bar">
+                      <div class="skill-progress" data-progress="95"></div>
+                    </div>
+                    <span class="skill-percent">95%</span>
+                  </div>
+                  <div class="skill-item">
+                    <span class="skill-name">CSS3</span>
+                    <div class="skill-bar">
+                      <div class="skill-progress" data-progress="93"></div>
+                    </div>
+                    <span class="skill-percent">93%</span>
+                  </div>
+                  <div class="skill-item">
+                    <span class="skill-name">JavaScript (ES6+)</span>
+                    <div class="skill-bar">
+                      <div class="skill-progress" data-progress="90"></div>
+                    </div>
+                    <span class="skill-percent">90%</span>
+                  </div>
+                  <div class="skill-item">
+                    <span class="skill-name">React.js</span>
+                    <div class="skill-bar">
+                      <div class="skill-progress" data-progress="88"></div>
+                    </div>
+                    <span class="skill-percent">88%</span>
+                  </div>
+                  <div class="skill-item">
+                    <span class="skill-name">Redux Toolkit</span>
+                    <div class="skill-bar">
+                      <div class="skill-progress" data-progress="85"></div>
+                    </div>
+                    <span class="skill-percent">85%</span>
+                  </div>
+                  <div class="skill-item">
+                    <span class="skill-name">Tailwind CSS</span>
+                    <div class="skill-bar">
+                      <div class="skill-progress" data-progress="90"></div>
+                    </div>
+                    <span class="skill-percent">90%</span>
+                  </div>
+                </div>
+              </div>
+
+              <div
+                class="skill-category"
+                data-aos="fade-right"
+                data-aos-delay="300"
+              >
+                <div class="category-header">
+                  <i class="fas fa-server"></i>
+                  <span class="category-title">Backend Development</span>
+                </div>
+                <div class="skill-list">
+                  <div class="skill-item">
+                    <span class="skill-name">Node.js</span>
+                    <div class="skill-bar">
+                      <div class="skill-progress" data-progress="92"></div>
+                    </div>
+                    <span class="skill-percent">92%</span>
+                  </div>
+                  <div class="skill-item">
+                    <span class="skill-name">Express.js</span>
+                    <div class="skill-bar">
+                      <div class="skill-progress" data-progress="90"></div>
+                    </div>
+                    <span class="skill-percent">90%</span>
+                  </div>
+                  <div class="skill-item">
+                    <span class="skill-name">MongoDB</span>
+                    <div class="skill-bar">
+                      <div class="skill-progress" data-progress="88"></div>
+                    </div>
+                    <span class="skill-percent">88%</span>
+                  </div>
+                  <div class="skill-item">
+                    <span class="skill-name">RESTful APIs</span>
+                    <div class="skill-bar">
+                      <div class="skill-progress" data-progress="87"></div>
+                    </div>
+                    <span class="skill-percent">87%</span>
+                  </div>
+                </div>
+              </div>
+
+              <div
+                class="skill-category"
+                data-aos="fade-right"
+                data-aos-delay="400"
+              >
+                <div class="category-header">
+                  <i class="fas fa-tools"></i>
+                  <span class="category-title">Tools & Technologies</span>
+                </div>
+                <div class="skill-list">
+                  <div class="skill-item">
+                    <span class="skill-name">Git & GitHub</span>
+                    <div class="skill-bar">
+                      <div class="skill-progress" data-progress="93"></div>
+                    </div>
+                    <span class="skill-percent">93%</span>
+                  </div>
+                  <div class="skill-item">
+                    <span class="skill-name">Three.js</span>
+                    <div class="skill-bar">
+                      <div class="skill-progress" data-progress="80"></div>
+                    </div>
+                    <span class="skill-percent">80%</span>
+                  </div>
+                  <div class="skill-item">
+                    <span class="skill-name">Figma</span>
+                    <div class="skill-bar">
+                      <div class="skill-progress" data-progress="85"></div>
+                    </div>
+                    <span class="skill-percent">85%</span>
+                  </div>
+                  <div class="skill-item">
+                    <span class="skill-name">Bootstrap</span>
+                    <div class="skill-bar">
+                      <div class="skill-progress" data-progress="90"></div>
+                    </div>
+                    <span class="skill-percent">90%</span>
+                  </div>
+                </div>
+              </div>
+
+              <div
+                class="skill-category"
+                data-aos="fade-right"
+                data-aos-delay="500"
+              >
+                <div class="category-header">
+                  <i class="fas fa-database"></i>
+                  <span class="category-title">Additional Skills</span>
+                </div>
+                <div class="skill-list">
+                  <div class="skill-item">
+                    <span class="skill-name">EJS Templates</span>
+                    <div class="skill-bar">
+                      <div class="skill-progress" data-progress="88"></div>
+                    </div>
+                    <span class="skill-percent">88%</span>
+                  </div>
+                  <div class="skill-item">
+                    <span class="skill-name">Responsive Design</span>
+                    <div class="skill-bar">
+                      <div class="skill-progress" data-progress="92"></div>
+                    </div>
+                    <span class="skill-percent">92%</span>
+                  </div>
+                  <div class="skill-item">
+                    <span class="skill-name">REST APIs Integration</span>
+                    <div class="skill-bar">
+                      <div class="skill-progress" data-progress="87"></div>
+                    </div>
+                    <span class="skill-percent">87%</span>
+                  </div>
+                  <div class="skill-item">
+                    <span class="skill-name">UI/UX Design</span>
+                    <div class="skill-bar">
+                      <div class="skill-progress" data-progress="82"></div>
+                    </div>
+                    <span class="skill-percent">82%</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="terminal-line blank"></div>
+            <div class="terminal-line output">
+              <span class="comment"># Core Technologies</span>
+            </div>
+            <div class="terminal-line output">
+              <span class="key">Frontend:</span> HTML5, CSS3, JavaScript,
+              React.js, Redux, Tailwind CSS, Bootstrap
+            </div>
+            <div class="terminal-line output">
+              <span class="key">Backend:</span> Node.js, Express.js, MongoDB,
+              REST APIs, EJS
+            </div>
+            <div class="terminal-line output">
+              <span class="key">Tools:</span> Git, GitHub, Figma, Three.js, VS
+              Code
+            </div>
+            <div class="terminal-line blank"></div>
+            <div class="terminal-line">
+              <span class="prompt-symbol">~$</span>
+              <span class="cursor-blink">_</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Timeline Section -->
+    <section id="experience" class="experience-section py-5">
+      <div class="container">
+        <div class="section-header mb-5" data-aos="fade-up">
+          <h2 class="section-title">
+            <span class="prompt">$</span> git log --all --graph
+          </h2>
+          <p class="section-subtitle">
+            What I have done so far - Work Experience
+          </p>
+        </div>
+
+        <div class="timeline">
+          <!-- Timeline Item 1 -->
+          <div class="timeline-item" data-aos="fade-up" data-aos-delay="100">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content glass-card">
+              <div class="timeline-date">
+                <i class="fas fa-calendar-alt"></i>
+                Jan 2023 - Present
+              </div>
+              <h3 class="timeline-title">Senior MERN Stack Developer</h3>
+              <h4 class="timeline-company">
+                <i class="fas fa-building"></i>
+                Tech Innovations Inc.
+              </h4>
+              <ul class="timeline-description">
+                <li>
+                  Led development of microservices architecture handling 1M+
+                  daily requests
+                </li>
+                <li>
+                  Implemented Redis caching strategy reducing API response time
+                  by 60%
+                </li>
+                <li>
+                  Designed and deployed distributed search engine with Kafka
+                  message queuing
+                </li>
+                <li>
+                  Mentored junior developers and conducted code reviews for team
+                  of 8
+                </li>
+                <li>Optimized database queries reducing load times by 45%</li>
+              </ul>
+              <div class="timeline-tech">
+                <span class="tech-tag">React</span>
+                <span class="tech-tag">Node.js</span>
+                <span class="tech-tag">MongoDB</span>
+                <span class="tech-tag">Kafka</span>
+                <span class="tech-tag">Redis</span>
+                <span class="tech-tag">AWS</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Timeline Item 2 -->
+          <div class="timeline-item" data-aos="fade-up" data-aos-delay="200">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content glass-card">
+              <div class="timeline-date">
+                <i class="fas fa-calendar-alt"></i>
+                Jun 2021 - Dec 2022
+              </div>
+              <h3 class="timeline-title">Full Stack Developer</h3>
+              <h4 class="timeline-company">
+                <i class="fas fa-building"></i>
+                Digital Solutions Co.
+              </h4>
+              <ul class="timeline-description">
+                <li>
+                  Developed and maintained 10+ client-facing web applications
+                </li>
+                <li>
+                  Built RESTful APIs serving 500K+ requests daily with 99.9%
+                  uptime
+                </li>
+                <li>
+                  Implemented real-time features using Socket.io and WebSockets
+                </li>
+                <li>
+                  Integrated third-party payment gateways (Stripe, PayPal)
+                </li>
+                <li>
+                  Collaborated with cross-functional teams using Agile
+                  methodologies
+                </li>
+              </ul>
+              <div class="timeline-tech">
+                <span class="tech-tag">MERN Stack</span>
+                <span class="tech-tag">PostgreSQL</span>
+                <span class="tech-tag">Docker</span>
+                <span class="tech-tag">TypeScript</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Timeline Item 3 -->
+          <div class="timeline-item" data-aos="fade-up" data-aos-delay="300">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content glass-card">
+              <div class="timeline-date">
+                <i class="fas fa-calendar-alt"></i>
+                Jan 2020 - May 2021
+              </div>
+              <h3 class="timeline-title">Junior Web Developer</h3>
+              <h4 class="timeline-company">
+                <i class="fas fa-building"></i>
+                StartUp Ventures
+              </h4>
+              <ul class="timeline-description">
+                <li>
+                  Contributed to development of e-commerce platform from scratch
+                </li>
+                <li>
+                  Implemented responsive UI components using React and Bootstrap
+                </li>
+                <li>
+                  Wrote comprehensive unit and integration tests achieving 85%
+                  coverage
+                </li>
+                <li>
+                  Participated in daily stand-ups and sprint planning sessions
+                </li>
+                <li>Fixed 100+ bugs and implemented feature requests</li>
+              </ul>
+              <div class="timeline-tech">
+                <span class="tech-tag">React</span>
+                <span class="tech-tag">Express</span>
+                <span class="tech-tag">MongoDB</span>
+                <span class="tech-tag">Bootstrap</span>
+                <span class="tech-tag">Git</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Timeline Item 4 -->
+          <div class="timeline-item" data-aos="fade-up" data-aos-delay="400">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content glass-card">
+              <div class="timeline-date">
+                <i class="fas fa-calendar-alt"></i>
+                Aug 2019 - Dec 2019
+              </div>
+              <h3 class="timeline-title">Web Development Intern</h3>
+              <h4 class="timeline-company">
+                <i class="fas fa-building"></i>
+                Creative Agency Ltd.
+              </h4>
+              <ul class="timeline-description">
+                <li>Assisted in building client websites and landing pages</li>
+                <li>
+                  Learned modern web development practices and version control
+                </li>
+                <li>
+                  Created reusable UI components and maintained style guides
+                </li>
+                <li>
+                  Collaborated with designers to implement pixel-perfect designs
+                </li>
+                <li>Participated in code reviews and technical discussions</li>
+              </ul>
+              <div class="timeline-tech">
+                <span class="tech-tag">HTML/CSS</span>
+                <span class="tech-tag">JavaScript</span>
+                <span class="tech-tag">Node.js</span>
+                <span class="tech-tag">Git</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section py-5">
+      <div class="container">
+        <div class="section-header mb-5" data-aos="fade-up">
+          <h2 class="section-title">
+            <span class="prompt">$</span> ./send_message.sh
+          </h2>
+          <p class="section-subtitle">
+            Get in touch - Let's build something amazing together
+          </p>
+        </div>
+
+        <div class="row justify-content-center">
+          <div class="col-lg-8">
+            <div
+              class="contact-container glass-card"
+              data-aos="fade-up"
+              data-aos-delay="100"
+            >
+              <form id="contactForm" class="contact-form">
+                <div class="form-floating mb-4">
+                  <input
+                    type="text"
+                    class="form-control"
+                    id="name"
+                    placeholder="Name"
+                    required
+                  />
+                  <label for="name">
+                    <i class="fas fa-user me-2"></i>What's your good name?
+                  </label>
+                  <div class="invalid-feedback">Please provide your name.</div>
+                </div>
+
+                <div class="form-floating mb-4">
+                  <input
+                    type="email"
+                    class="form-control"
+                    id="email"
+                    placeholder="Email"
+                    required
+                  />
+                  <label for="email">
+                    <i class="fas fa-envelope me-2"></i>What's your web address?
+                  </label>
+                  <div class="invalid-feedback">
+                    Please provide a valid email address.
+                  </div>
+                </div>
+
+                <div class="form-floating mb-4">
+                  <textarea
+                    class="form-control"
+                    id="message"
+                    placeholder="Message"
+                    style="height: 150px"
+                    required
+                  ></textarea>
+                  <label for="message">
+                    <i class="fas fa-comment-dots me-2"></i>What you want to
+                    say?
+                  </label>
+                  <div class="invalid-feedback">Please provide a message.</div>
+                </div>
+
+                <button type="submit" class="btn btn-primary btn-glow w-100">
+                  <span class="btn-text">
+                    <i class="fas fa-paper-plane me-2"></i>Send
+                  </span>
+                  <span class="btn-loader d-none">
+                    <i class="fas fa-spinner fa-spin me-2"></i>Sending...
+                  </span>
+                </button>
+
+                <div id="formMessage" class="form-message mt-3"></div>
+              </form>
+            </div>
+
+            <!-- Contact Info -->
+            <div
+              class="contact-info mt-5"
+              data-aos="fade-up"
+              data-aos-delay="200"
+            >
+              <div class="row g-4">
+                <div class="col-md-4">
+                  <div class="info-card glass-card text-center">
+                    <i class="fas fa-envelope fa-2x mb-3"></i>
+                    <h5>Email</h5>
+                    <p class="mb-0">contact@kundan.dev</p>
+                  </div>
+                </div>
+                <div class="col-md-4">
+                  <div class="info-card glass-card text-center">
+                    <i class="fab fa-github fa-2x mb-3"></i>
+                    <h5>GitHub</h5>
+                    <p class="mb-0">
+                      <a
+                        href="https://github.com/kundansingh333"
+                        target="_blank"
+                        style="
+                          color: var(--text-secondary);
+                          text-decoration: none;
+                        "
+                      >
+                        @kundansingh333
+                      </a>
+                    </p>
+                  </div>
+                </div>
+                <div class="col-md-4">
+                  <div class="info-card glass-card text-center">
+                    <i class="fab fa-linkedin fa-2x mb-3"></i>
+                    <h5>LinkedIn</h5>
+                    <p class="mb-0">
+                      <a
+                        href="https://www.linkedin.com/in/kundankumar333/"
+                        target="_blank"
+                        style="
+                          color: var(--text-secondary);
+                          text-decoration: none;
+                        "
+                      >
+                        /in/kundankumar333
+                      </a>
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer py-4">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-md-6 text-center text-md-start">
+            <p class="mb-0">
+              <span class="prompt">$</span> echo "Built with
+              <span class="text-cyber">♥</span> by Kundan Kumar"
+            </p>
+          </div>
+          <div class="col-md-6 text-center text-md-end">
+            <div class="social-links">
+              <a
+                href="https://github.com/kundansingh333"
+                class="social-link"
+                target="_blank"
+              >
+                <i class="fab fa-github"></i>
+              </a>
+              <a
+                href="https://www.linkedin.com/in/kundankumar333/"
+                class="social-link"
+                target="_blank"
+              >
+                <i class="fab fa-linkedin"></i>
+              </a>
+              <a href="#contact" class="social-link">
+                <i class="fas fa-envelope"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- AOS Library -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+  </body>
+</html>
